@@ -1,0 +1,9 @@
+numpy 
+scikit-learn 
+mlflow 
+fastapi 
+uvicorn 
+pydantic 
+matplotlib 
+scipy 
+statsmodels
